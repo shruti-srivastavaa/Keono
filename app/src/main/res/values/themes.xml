@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LoginScreen" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#C9A96E</item>
+        <item name="colorPrimaryVariant">#A67C52</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#D4A574</item>
+        <item name="colorSecondaryVariant">#8D6E63</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+    </style>
+</resources>

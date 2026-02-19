@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Local properties
+local.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
